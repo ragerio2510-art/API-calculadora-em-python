@@ -1,5 +1,79 @@
 # API-calculadora-em-python
 API fácil  para se calcular 
+API de Calculadora
+
+Esta é uma API simples feita em Python utilizando Flask que realiza operações matemáticas básicas.
+A API recebe dois números e uma operação e retorna o resultado em formato JSON.
+Operações disponíveis:
+soma
+subtração
+multiplicação
+divisão
+Tecnologias utilizadas
+Python
+Flask
+Como executar o projeto
+Instale o Python no seu computador.
+Instale a biblioteca Flask:
+Copiar código
+
+pip install flask
+Execute o arquivo da API:
+Copiar código
+
+python app.py
+A API irá iniciar no seguinte endereço:
+Copiar código
+
+http://127.0.0.1:5000
+Endpoint da API
+POST /calcular
+Esse endpoint recebe dois números e uma operação matemática.
+Exemplo de requisição
+Envie um POST para:
+Copiar código
+
+http://127.0.0.1:5000/calcular
+Com o seguinte JSON:
+JSON
+Copiar código
+{
+ "numero1": 10,
+ "numero2": 5,
+ "operacao": "soma"
+}
+Exemplo de resposta
+Se a operação for válida, a API retorna:
+JSON
+Copiar código
+{
+ "resultado": 15
+}
+Exemplo de erro
+Se o usuário tentar dividir por zero:
+JSON
+Copiar código
+{
+ "erro": "impossivel dividir por zero"
+}
+Código de resposta:
+Copiar código
+
+400 Bad Request
+Operações aceitas
+Operação
+Descrição
+soma
+Soma dois números
+subtração
+Subtrai dois números
+multiplicação
+Multiplica dois números
+divisão
+Divide dois números
+
+
+
 from flask import Flask, request, jsonify
 
 app = Flask(_name_)
