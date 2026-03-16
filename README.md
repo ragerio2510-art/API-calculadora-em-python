@@ -2,7 +2,7 @@
 API fácil  para se calcular 
 API de Calculadora
 
-Esta é uma API simples feita em Python utilizando Flask que realiza operações matemáticas básicas.
+Essa é uma API simples feita em Python utilizando Flask que realiza operações matemáticas básicas.
 A API recebe dois números e uma operação e retorna o resultado em formato JSON.
 Operações disponíveis:
 soma
@@ -103,8 +103,17 @@ def calcular():
             return jsonify({"erro": "impossivel dividir por zero"}), 400
         resultado = numero1 / numero2
 
+
     return jsonify({"resultado": resultado})
 
 
 if _name_ == "_main_":
     app.run(debug=True)
+
+
+
+    RESPOSTAS
+        o que foi feito de forma profissional:
+        sendo sincero, eu fiz o codigo base mas chupei muito de videos e usei IA para conseguir arrumar pontos  e terminar o API.
+        como eu posso melhorar o projeto:
+        aumentar a quantidade de numeros, possibilitar usar mais operações de uma vez, e  dar mais opções de personalizacão ao usuario.
